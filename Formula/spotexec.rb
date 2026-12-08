@@ -5,13 +5,13 @@
 class Spotexec < Formula
   desc "Offload tests and builds from local worktrees to remote and AWS Spot runners"
   homepage "https://spotexec.com"
-  version "0.15.0"
+  version "0.16.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/daintreehq/spotexec/releases/download/v0.15.0/spotexec_0.15.0_darwin_amd64.tar.gz"
-      sha256 "6f039d10fda8380ddfa94281d596d384b2b667cc2a39adbf208daad785da6bb4"
+      url "https://github.com/daintreehq/spotexec/releases/download/v0.16.0/spotexec_0.16.0_darwin_amd64.tar.gz"
+      sha256 "9e468115334ef8857b8d0cea00ab0d5a94d15e88dca7c9a559e8ebeaa7140783"
 
       define_method(:install) do
         bin.install "spotexec"
@@ -25,8 +25,8 @@ class Spotexec < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/daintreehq/spotexec/releases/download/v0.15.0/spotexec_0.15.0_darwin_arm64.tar.gz"
-      sha256 "5237759c19de8dc60c227cee07eeb94c244418fa8c5a644673af880f22a2b909"
+      url "https://github.com/daintreehq/spotexec/releases/download/v0.16.0/spotexec_0.16.0_darwin_arm64.tar.gz"
+      sha256 "fb9c3045eaaf4584eb8be7cdbc319d17fd027f96d9ff6e6091656fc850ce3c79"
 
       define_method(:install) do
         bin.install "spotexec"
@@ -43,8 +43,8 @@ class Spotexec < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/daintreehq/spotexec/releases/download/v0.15.0/spotexec_0.15.0_linux_amd64.tar.gz"
-      sha256 "516189e3e90f4e0027b2e041e39e741f3f8baec57da1131bd655b4a55d1972c6"
+      url "https://github.com/daintreehq/spotexec/releases/download/v0.16.0/spotexec_0.16.0_linux_amd64.tar.gz"
+      sha256 "da598c6ef2c9df35c8f97d3d0701e09a5dbef9983d6e35a337b593a6d60dc40b"
       define_method(:install) do
         bin.install "spotexec"
         bin.install_symlink "spotexec" => "sx"
@@ -57,8 +57,8 @@ class Spotexec < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/daintreehq/spotexec/releases/download/v0.15.0/spotexec_0.15.0_linux_arm64.tar.gz"
-      sha256 "a5e2a0555085f43d8e009d20873d252ae39434a950c7cafaf42c63cedd7f6d5d"
+      url "https://github.com/daintreehq/spotexec/releases/download/v0.16.0/spotexec_0.16.0_linux_arm64.tar.gz"
+      sha256 "84458bdafc41f28f36c573f421f72c1003d9673ac1ab1e1ad1c9c5fc57f8fa41"
       define_method(:install) do
         bin.install "spotexec"
         bin.install_symlink "spotexec" => "sx"
