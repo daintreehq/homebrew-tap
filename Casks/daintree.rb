@@ -1,9 +1,9 @@
 cask "daintree" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.54.0"
-  sha256 arm:   "0c3faeea4fb58997c9386d5a972d6713e415a538fb561ef625a5cfafcaeaaa7d",
-         intel: "8b30c3c7e04977431407c46b8b9e82f188a35fb4e30df6c6ab09b7cc5babf2cf"
+  version "0.55.0"
+  sha256 arm:   "11bd719395d7a8d6e284a610b960cede7a867d7118bc4b79af7fdc9b5180971b",
+         intel: "bddcb69f98d1f9fa702aff0e14d2cede43fd8ee576417561bbb11385ba51cb25"
 
   url "https://updates.daintree.org/releases/Daintree-#{version}-#{arch}.dmg"
   name "Daintree"
